@@ -2,15 +2,15 @@ Welcome to the cc17-3f-the-boys wiki!
 
 Farm-produce Mobile Application
 
-Targeted SDG : #8: Decent Work and Economic Growth
+**Targeted SDG :** #8: Decent Work and Economic Growth
 
-Target users: Farmers, vegetable and fruit growers
+**Target users:** Farmers, vegetable and fruit growers
 
-Goal: The team "The Boys" decided to create a mobile application that will allow farmers and vegetables and fruit growers to sell their products through a mobile application. The team believes that through a mobile device, their products can be exposed to a greater audience. The aim of this mobile application is to provide an added alternative means to sell vegetables and fruits to more people, and help provide livelihood to more people who need it.
+**Goal:** The team "The Boys" decided to create a mobile application that will allow farmers and vegetables and fruit growers to sell their products through a mobile application. The team believes that through a mobile device, their products can be exposed to a greater audience. The aim of this mobile application is to provide an added alternative means to sell vegetables and fruits to more people, and help provide livelihood to more people who need it.
 
  
 
-SMART
+**SMART**
 
 S: The problem of oversupply and wasted produce can be prevented if vegetables and fruits can be marketed to a larger audience. This also helps in solving the problem of low sales of produce among our farmers and growers.
 
@@ -24,7 +24,7 @@ T: The application development may take up to 3 months, this is enough time to c
 
  
 
-Features:
+**Features:**
 
 As a user I should be able to create my own profile for selling my products.
 
