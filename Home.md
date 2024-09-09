@@ -26,7 +26,7 @@ T: The application development may take up to 3 months, this is enough time to c
 
 **Features:**
 
-As a user I should be able to create my own profile for selling my products.
+As a user I should be able to create my own profile for selling my products and buying from registered farmers.
 
 As a user, I can post my products in my profile page.
 
