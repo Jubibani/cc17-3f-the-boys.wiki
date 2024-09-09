@@ -8,7 +8,7 @@
 
  
 
-# SMART
+# SMART Objectives
 
 **S:** The problem of oversupply and wasted produce can be prevented if vegetables and fruits can be marketed to a larger audience. This also helps in solving the problem of low sales of produce among our farmers and growers.
 
