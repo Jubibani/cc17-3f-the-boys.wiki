@@ -22,7 +22,7 @@
 
  
 
-# Features:
+# Features
 
 As a user I should be able to create my own profile for selling my products.
 
